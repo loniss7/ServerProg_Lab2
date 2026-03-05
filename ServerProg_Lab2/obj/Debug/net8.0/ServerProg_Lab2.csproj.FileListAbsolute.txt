@@ -1,0 +1,14 @@
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\bin\Debug\net8.0\ServerProg_Lab2.exe
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\bin\Debug\net8.0\ServerProg_Lab2.deps.json
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\bin\Debug\net8.0\ServerProg_Lab2.runtimeconfig.json
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\bin\Debug\net8.0\ServerProg_Lab2.dll
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\bin\Debug\net8.0\ServerProg_Lab2.pdb
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\obj\Debug\net8.0\ServerProg_Lab2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\obj\Debug\net8.0\ServerProg_Lab2.AssemblyInfoInputs.cache
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\obj\Debug\net8.0\ServerProg_Lab2.AssemblyInfo.cs
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\obj\Debug\net8.0\ServerProg_Lab2.csproj.CoreCompileInputs.cache
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\obj\Debug\net8.0\ServerProg_Lab2.dll
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\obj\Debug\net8.0\refint\ServerProg_Lab2.dll
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\obj\Debug\net8.0\ServerProg_Lab2.pdb
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\obj\Debug\net8.0\ServerProg_Lab2.genruntimeconfig.cache
+C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab2\ServerProg_lab2\obj\Debug\net8.0\ref\ServerProg_Lab2.dll
